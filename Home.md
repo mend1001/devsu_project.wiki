@@ -30,7 +30,7 @@ The entire system can be deployed using **Docker Compose** without the need of a
 For a **step-by-step deployment guide**, please visit the project Wiki:
 
 ➡ **Project Wiki:**  
-`https://github.com/<your-user>/<your-repo>/wiki`
+`https://github.com/mend1001/devsu_project.git`
 
 The Wiki contains instructions for:
 
